@@ -1,14 +1,27 @@
 # Домашнее задание к занятию 3 «Резервное копирование»
 
+---
+
+### Задание 1
+- Составьте команду rsync, которая позволяет создавать зеркальную копию домашней директории пользователя в директорию /tmp/backup
+- Необходимо исключить из синхронизации все директории, начинающиеся с точки (скрытые)
+- Необходимо сделать так, чтобы rsync подсчитывал хэш-суммы для всех файлов, даже если их время модификации и размер идентичны в источнике и приемнике.
+- На проверку направить скриншот с командой и результатом ее выполнения
+
+### Задание 2
+- Написать скрипт и настроить задачу на регулярное резервное копирование домашней директории пользователя с помощью rsync и cron.
+- Резервная копия должна быть полностью зеркальной
+- Резервная копия должна создаваться раз в день, в системном логе должна появляться запись об успешном или неуспешном выполнении операции
+- Резервная копия размещается локально, в директории /tmp/backup
+- На проверку направить файл crontab и скриншот с результатом работы утилиты.
+
+---
+
 ## Выполненные задачи
 
 ---
-### Задание 1. Зеркальная копия домашней директории с помощью rsync
+### Задание 1
 
-**Условие:**
-- Создать зеркальную копию домашней директории пользователя в `/tmp/backup`
-- Исключить из синхронизации все директории, начинающиеся с точки (скрытые)
-- Rsync должен подсчитывать хэш-суммы для всех файлов, даже если время модификации и размер идентичны
 
 **Команда:**
 ```bash
@@ -43,24 +56,20 @@ echo "кэш" > ~/.cache/data.cache
 ```
 
 **Результат выполнения:**
-![](Task1/task1-1.png)
-![](Task1/task1-2.png)
+![](Task1/Task1-1.png)
+![](Task1/Task1-2.png)
+
 
 Проверка отсутствия скрытых папок:
-![](Task1/task1-3.png)
+
+![](Task1/Task1-3.png)
 
 **Вывод:**
 В директории /tmp/backup создана зеркальная копия домашней директории. Скрытые папки (.config, .cache) и их содержимое исключены из синхронизации. Параметр --checksum гарантирует проверку по хэш-суммам.
 
 ---
-### Задание 2. Регулярное резервное копирование с помощью rsync и cron
+### Задание 2
 
-**Условие:**
-- Написать скрипт для резервного копирования домашней директории
-- Настроить ежедневное выполнение через cron
-- Резервная копия должна быть полностью зеркальной
-- В системном логе должна появляться запись об успешном или неуспешном выполнении
-- Резервная копия размещается локально в /tmp/backup
 
 **Скрипт резервного копирования:**
 
@@ -140,18 +149,87 @@ unset RSYNC_PASSWORD
 chmod +x ~/scripts/backup.sh
 ```
 
-Настройка Cron:
+Настройка [**Cron**](configs/crontab)
 
-[**Конфигурационный файл**](configs/crontab)
+Содержимое скрипта [**remote_backup**](configs/remote_backup.sh):
+```
+#!/bin/bash
 
-Результаты проверки:
+# ============================================
+# Скрипт удаленного резервного копирования
+# UbuntuHW1Desktop (192.168.0.132) -> UbuntuHWRsync (192.168.0.234)
+# ============================================
 
-Содержимое скрипта backup.sh:
-[**Конфигурационный файл**](configs/remote_backup.sh)
+# Настройки
+SOURCE_DIR="$HOME/"
+REMOTE_USER="backup_user"
+REMOTE_HOST="192.168.0.234"  # IP UbuntuHWRsync
+REMOTE_MODULE="home_backup"
+LOG_FILE="$HOME/backup.log"
+TIMESTAMP=$(date '+%Y-%m-%d %H:%M:%S')
+
+# Файл с паролем
+PASSWORD_FILE="$HOME/.rsync_password"
+
+# Функция логирования
+log_message() {
+    echo "$TIMESTAMP - $1" | tee -a "$LOG_FILE"
+}
+
+# Проверка файла с паролем
+if [ ! -f "$PASSWORD_FILE" ]; then
+    log_message "ERROR: Password file $PASSWORD_FILE not found"
+    exit 1
+fi
+
+# Установка пароля для rsync
+export RSYNC_PASSWORD=$(cat "$PASSWORD_FILE")
+
+# Проверка доступности удаленного хоста
+log_message "Checking remote host $REMOTE_HOST..."
+if ! ping -c 1 -W 2 $REMOTE_HOST > /dev/null 2>&1; then
+    log_message "ERROR: Remote host $REMOTE_HOST is unreachable"
+    unset RSYNC_PASSWORD
+    exit 1
+fi
+
+# Выполнение резервного копирования
+log_message "Starting remote backup from $SOURCE_DIR to $REMOTE_HOST::$REMOTE_MODULE"
+
+
+rsync -avzh \
+    --checksum \
+    --exclude='.*' \
+    --delete \
+    --progress \
+    "$SOURCE_DIR" \
+    "$REMOTE_USER@$REMOTE_HOST::$REMOTE_MODULE/" \
+    2>&1 | while read line; do
+        log_message "RSYNC: $line"
+    done
+
+# Проверка статуса
+if [ ${PIPESTATUS[0]} -eq 0 ]; then
+    log_message "SUCCESS: Remote backup completed successfully"
+else
+    log_message "ERROR: Remote backup failed with exit code $?"
+    unset RSYNC_PASSWORD
+    exit 1
+fi
+
+log_message "Remote backup process finished"
+
+# Очистка переменной с паролем
+unset RSYNC_PASSWORD
+```
 
 Ручной запуск скрипта:
-![](Task2/task2-3.png)
-![](Task2/task2-4.png)
+![](Task2/Task2-3.png)
+![](Task2/Task2-4.png)
+
+
+Лог выполнения [**backup.log**](configs/backup.log)
+
 
 Содержание резервной копии:
 
@@ -182,6 +260,11 @@ drwxr-xr-x  2 shilden shilden     4096 мар  2 17:32 Videos
 drwxrwxr-x  3 shilden shilden     4096 мар  2 20:17 yandex-cloud
 ```
 
-Лог выполнения backup.log:
-[**Конфигурационный файл**](configs/backup.log)
+**Вывод:**
 
+- Настроено ежедневное зеркальное резервное копирование домашней директории
+- Скрипт корректно логирует все операции в ~/backup.log
+- В системном логе /var/log/syslog появляются записи о выполнении
+- Параметр --delete гарантирует полную зеркальность копии
+- Параметр --checksum обеспечивает проверку по хэш-суммам
+ ---
