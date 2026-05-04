@@ -233,32 +233,7 @@ unset RSYNC_PASSWORD
 
 Содержание резервной копии:
 
-```
-shilden@UbuntuHW1Desktop:~$ ls -la /tmp/backup/
-итого 67460
-drwxr-x--- 17 shilden shilden     4096 мая  4 18:09 .
-drwxrwxrwt 22 root    root        4096 мая  4 19:38 ..
-drwxrwxr-x  2 shilden shilden     4096 мар  2 20:50 ansible-project
--rwxrwx---  1 shilden shilden     2474 мар  2 15:04 authorized_key.json
--rw-rw-r--  1 shilden shilden    18636 мая  4 18:05 backup.log
--rw-rw-r--  1 shilden shilden     1131 мая  4 18:04 crontab_rsync_task.txt
-drwxr-xr-x  2 shilden shilden     4096 мар  2 17:32 Desktop
-drwxrwxr-x  3 shilden shilden     4096 мар 13 21:49 devops-hw
-drwxr-xr-x  2 shilden shilden     4096 мая  4 18:09 Documents
-drwxr-xr-x  3 shilden shilden     4096 мар 13 17:04 Downloads
-drwxrwxr-x  3 shilden shilden     4096 мар  6 16:00 git-hw
--rw-rw-r--  1 shilden shilden       41 мар  6 15:28 git.txt
--rw-rw-r--  1 shilden shilden 68972532 июл  2  2024 go1.22.5.linux-amd64.tar.gz
-drwxr-xr-x  2 shilden shilden     4096 мар  2 17:32 Music
-drwxr-xr-x  2 shilden shilden     4096 мар  2 17:32 Pictures
-drwxr-xr-x  2 shilden shilden     4096 мар  2 17:32 Public
-drwxrwxr-x  2 shilden shilden     4096 мая  4 17:59 scripts
-drwx------  5 shilden shilden     4096 мар  2 18:43 snap
-drwxr-xr-x  2 shilden shilden     4096 мар  2 17:32 Templates
-drwxrwxr-x  2 shilden shilden     4096 мар  2 22:42 terraform-projects
-drwxr-xr-x  2 shilden shilden     4096 мар  2 17:32 Videos
-drwxrwxr-x  3 shilden shilden     4096 мар  2 20:17 yandex-cloud
-```
+![](Task2/Task2-5.png)
 
 **Вывод:**
 
