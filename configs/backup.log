@@ -1,0 +1,196 @@
+2026-05-04 18:01:00 - Checking remote host 192.168.0.234...
+2026-05-04 18:01:00 - Starting remote backup from /home/shilden/ to 192.168.0.234::home_backup
+2026-05-04 18:01:00 - RSYNC: sending incremental file list
+2026-05-04 18:01:00 - RSYNC: ./
+2026-05-04 18:01:00 - RSYNC: authorized_key.json
+          2,47K 100%    0,00kB/s    0:00:00 (xfr#1, to-chk=117/119)
+2026-05-04 18:01:00 - RSYNC: backup.log
+            214 100%  208,98kB/s    0:00:00 (xfr#2, to-chk=116/119)
+2026-05-04 18:01:00 - RSYNC: git.txt
+             41 100%   40,04kB/s    0:00:00 (xfr#3, to-chk=115/119)
+2026-05-04 18:01:00 - RSYNC: go1.22.5.linux-amd64.tar.gz
+         68,97M 100%   92,25MB/s    0:00:00 (xfr#4, to-chk=114/119)
+2026-05-04 18:01:00 - RSYNC: Desktop/
+2026-05-04 18:01:00 - RSYNC: Documents/
+2026-05-04 18:01:00 - RSYNC: Documents/AAAAC3NzaC1lZDI1NTE5AAAAIAtFVTjkxHIGO58YWJOaP.md
+             94 100%    0,13kB/s    0:00:00 (xfr#5, to-chk=98/119)
+2026-05-04 18:01:00 - RSYNC: Downloads/
+2026-05-04 18:01:00 - RSYNC: Downloads/rx-input-layout-switcherwzmn.net.v10.shell-extension.zip
+          4,08K 100%    5,59kB/s    0:00:00 (xfr#6, to-chk=97/119)
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main.zip
+        587,05K 100%  796,23kB/s    0:00:00 (xfr#7, to-chk=96/119)
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/LICENSE
+          1,04K 100%    1,41kB/s    0:00:00 (xfr#8, to-chk=94/119)
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/README.md
+          3,97K 100%    5,39kB/s    0:00:00 (xfr#9, to-chk=93/119)
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/README_EN.md
+          2,66K 100%    3,61kB/s    0:00:00 (xfr#10, to-chk=92/119)
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/install.sh
+          3,87K 100%    5,25kB/s    0:00:00 (xfr#11, to-chk=91/119)
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/bins/
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/bins/arm/
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/bins/arm/nfqws
+        117,56K 100%  159,22kB/s    0:00:00 (xfr#12, to-chk=83/119)
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/bins/arm64/
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/bins/arm64/nfqws
+        126,94K 100%  171,93kB/s    0:00:00 (xfr#13, to-chk=82/119)
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/bins/riscv64/
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/bins/riscv64/nfqws
+        150,82K 100%  204,00kB/s    0:00:00 (xfr#14, to-chk=81/119)
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/bins/x86/
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/bins/x86/nfqws
+        122,78K 100%  166,07kB/s    0:00:00 (xfr#15, to-chk=80/119)
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/bins/x86_64/
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/bins/x86_64/nfqws
+        127,01K 100%  171,79kB/s    0:00:00 (xfr#16, to-chk=79/119)
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/files/
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/files/autohosts.txt
+          1,64K 100%    2,21kB/s    0:00:00 (xfr#17, to-chk=78/119)
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/files/check.sh
+            514 100%    0,70kB/s    0:00:00 (xfr#18, to-chk=77/119)
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/files/config.txt
+          1,21K 100%    1,64kB/s    0:00:00 (xfr#19, to-chk=76/119)
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/files/ignore.txt
+            429 100%    0,58kB/s    0:00:00 (xfr#20, to-chk=75/119)
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/files/ipset.txt
+            335 100%    0,45kB/s    0:00:00 (xfr#21, to-chk=74/119)
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/files/uninstall.sh
+            213 100%    0,29kB/s    0:00:00 (xfr#22, to-chk=73/119)
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/files/youtube.txt
+            264 100%    0,36kB/s    0:00:00 (xfr#23, to-chk=72/119)
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/files/system/
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/files/system/quic_initial_www_google_com.bin
+          1,20K 100%    1,62kB/s    0:00:00 (xfr#24, to-chk=70/119)
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/files/system/starter.sh
+          6,20K 100%    8,39kB/s    0:00:00 (xfr#25, to-chk=69/119)
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/files/system/stopper.sh
+            815 100%    1,10kB/s    0:00:00 (xfr#26, to-chk=68/119)
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/files/system/tls_clienthello_www_google_com.bin
+            681 100%    0,92kB/s    0:00:00 (xfr#27, to-chk=67/119)
+2026-05-04 18:01:00 - RSYNC: Downloads/zapret-linux-easy-main/files/system/zapret.service
+            291 100%    0,39kB/s    0:00:00 (xfr#28, to-chk=66/119)
+2026-05-04 18:01:00 - RSYNC: Music/
+2026-05-04 18:01:00 - RSYNC: Pictures/
+2026-05-04 18:01:00 - RSYNC: Public/
+2026-05-04 18:01:00 - RSYNC: Templates/
+2026-05-04 18:01:00 - RSYNC: Videos/
+2026-05-04 18:01:00 - RSYNC: ansible-project/
+2026-05-04 18:01:00 - RSYNC: ansible-project/hosts.ini
+            255 100%    0,34kB/s    0:00:00 (xfr#29, to-chk=65/119)
+2026-05-04 18:01:00 - RSYNC: devops-hw/
+2026-05-04 18:01:00 - RSYNC: devops-hw/Dockerfile
+            192 100%    0,26kB/s    0:00:00 (xfr#30, to-chk=64/119)
+2026-05-04 18:01:00 - RSYNC: devops-hw/README.md
+          4,95K 100%    6,67kB/s    0:00:00 (xfr#31, to-chk=63/119)
+2026-05-04 18:01:00 - RSYNC: devops-hw/go.mod
+             47 100%    0,06kB/s    0:00:00 (xfr#32, to-chk=62/119)
+2026-05-04 18:01:00 - RSYNC: devops-hw/main.go
+            135 100%    0,18kB/s    0:00:00 (xfr#33, to-chk=61/119)
+2026-05-04 18:01:00 - RSYNC: devops-hw/main.sh
+             69 100%    0,09kB/s    0:00:00 (xfr#34, to-chk=60/119)
+2026-05-04 18:01:00 - RSYNC: devops-hw/main_test.go
+            164 100%    0,22kB/s    0:00:00 (xfr#35, to-chk=59/119)
+2026-05-04 18:01:00 - RSYNC: devops-hw/md-instruction.md
+          3,34K 100%    4,51kB/s    0:00:00 (xfr#36, to-chk=58/119)
+2026-05-04 18:01:00 - RSYNC: devops-hw/screen-instruction.md
+            903 100%    1,22kB/s    0:00:00 (xfr#37, to-chk=57/119)
+2026-05-04 18:01:00 - RSYNC: devops-hw/test.sh
+             55 100%    0,07kB/s    0:00:00 (xfr#38, to-chk=56/119)
+2026-05-04 18:01:00 - RSYNC: devops-hw/img/
+2026-05-04 18:01:00 - RSYNC: devops-hw/img/img15.png
+        814,99K 100%    1,06MB/s    0:00:00 (xfr#39, to-chk=54/119)
+2026-05-04 18:01:00 - RSYNC: devops-hw/img/img16.png
+        505,14K 100%  670,24kB/s    0:00:00 (xfr#40, to-chk=53/119)
+2026-05-04 18:01:00 - RSYNC: devops-hw/img/img17.png
+        549,26K 100%  716,14kB/s    0:00:00 (xfr#41, to-chk=52/119)
+2026-05-04 18:01:00 - RSYNC: devops-hw/img/img18.png
+        833,69K 100%    1,04MB/s    0:00:00 (xfr#42, to-chk=51/119)
+2026-05-04 18:01:00 - RSYNC: devops-hw/img/img19.png
+        627,70K 100%  796,09kB/s    0:00:00 (xfr#43, to-chk=50/119)
+2026-05-04 18:01:00 - RSYNC: devops-hw/img/img20.png
+        850,75K 100%    1,05MB/s    0:00:00 (xfr#44, to-chk=49/119)
+2026-05-04 18:01:00 - RSYNC: git-hw/
+2026-05-04 18:01:00 - RSYNC: git-hw/README.md
+          4,95K 100%    6,23kB/s    0:00:00 (xfr#45, to-chk=48/119)
+2026-05-04 18:01:00 - RSYNC: git-hw/README.md.save
+          6,12K 100%    7,71kB/s    0:00:00 (xfr#46, to-chk=47/119)
+2026-05-04 18:01:00 - RSYNC: git-hw/main.sh
+             69 100%    0,09kB/s    0:00:00 (xfr#47, to-chk=46/119)
+2026-05-04 18:01:00 - RSYNC: git-hw/md-instruction.md
+          3,34K 100%    4,21kB/s    0:00:00 (xfr#48, to-chk=45/119)
+2026-05-04 18:01:00 - RSYNC: git-hw/screen-instruction.md
+            903 100%    1,14kB/s    0:00:00 (xfr#49, to-chk=44/119)
+2026-05-04 18:01:00 - RSYNC: git-hw/test.sh
+             55 100%    0,07kB/s    0:00:00 (xfr#50, to-chk=43/119)
+2026-05-04 18:01:00 - RSYNC: git-hw/img/
+2026-05-04 18:01:00 - RSYNC: git-hw/img/img15.png
+        814,99K 100% 1017,76kB/s    0:00:00 (xfr#51, to-chk=41/119)
+2026-05-04 18:01:00 - RSYNC: git-hw/img/img16.png
+        505,14K 100%  622,85kB/s    0:00:00 (xfr#52, to-chk=40/119)
+2026-05-04 18:01:00 - RSYNC: git-hw/img/img17.png
+        549,26K 100%  663,85kB/s    0:00:00 (xfr#53, to-chk=39/119)
+2026-05-04 18:01:00 - RSYNC: git-hw/img/img18.png
+        833,69K 100% 1000,19kB/s    0:00:00 (xfr#54, to-chk=38/119)
+2026-05-04 18:01:00 - RSYNC: git-hw/img/img19.png
+        627,70K 100%  740,33kB/s    0:00:00 (xfr#55, to-chk=37/119)
+2026-05-04 18:01:00 - RSYNC: git-hw/img/img20.png
+        850,75K 100%  996,17kB/s    0:00:00 (xfr#56, to-chk=36/119)
+2026-05-04 18:01:00 - RSYNC: scripts/
+2026-05-04 18:01:00 - RSYNC: scripts/remote_backup.sh
+          1,97K 100%    2,31kB/s    0:00:00 (xfr#57, to-chk=35/119)
+2026-05-04 18:01:00 - RSYNC: snap/
+2026-05-04 18:01:00 - RSYNC: snap/firefox/
+2026-05-04 18:01:00 - RSYNC: snap/firefox/current -> 7901
+2026-05-04 18:01:00 - RSYNC: snap/firefox/6565/
+2026-05-04 18:01:00 - RSYNC: snap/firefox/7901/
+2026-05-04 18:01:00 - RSYNC: snap/firefox/common/
+2026-05-04 18:01:00 - RSYNC: snap/firmware-updater/
+2026-05-04 18:01:00 - RSYNC: snap/firmware-updater/current -> 216
+2026-05-04 18:01:00 - RSYNC: snap/firmware-updater/167/
+2026-05-04 18:01:00 - RSYNC: snap/firmware-updater/216/
+2026-05-04 18:01:00 - RSYNC: snap/firmware-updater/common/
+2026-05-04 18:01:00 - RSYNC: snap/snapd-desktop-integration/
+2026-05-04 18:01:00 - RSYNC: snap/snapd-desktop-integration/current -> 315
+2026-05-04 18:01:00 - RSYNC: snap/snapd-desktop-integration/315/
+2026-05-04 18:01:00 - RSYNC: snap/snapd-desktop-integration/315/Desktop/
+2026-05-04 18:01:00 - RSYNC: snap/snapd-desktop-integration/315/Documents/
+2026-05-04 18:01:00 - RSYNC: snap/snapd-desktop-integration/315/Downloads/
+2026-05-04 18:01:00 - RSYNC: snap/snapd-desktop-integration/315/Music/
+2026-05-04 18:01:00 - RSYNC: snap/snapd-desktop-integration/315/Pictures/
+2026-05-04 18:01:00 - RSYNC: snap/snapd-desktop-integration/315/Public/
+2026-05-04 18:01:00 - RSYNC: snap/snapd-desktop-integration/315/Templates/
+2026-05-04 18:01:00 - RSYNC: snap/snapd-desktop-integration/315/Videos/
+2026-05-04 18:01:00 - RSYNC: snap/snapd-desktop-integration/common/
+2026-05-04 18:01:00 - RSYNC: terraform-projects/
+2026-05-04 18:01:00 - RSYNC: terraform-projects/cloud-init.yml
+            259 100%    0,30kB/s    0:00:00 (xfr#58, to-chk=12/119)
+2026-05-04 18:01:00 - RSYNC: terraform-projects/main.tf
+          3,98K 100%    4,66kB/s    0:00:00 (xfr#59, to-chk=11/119)
+2026-05-04 18:01:00 - RSYNC: terraform-projects/providers.tf
+            300 100%    0,35kB/s    0:00:00 (xfr#60, to-chk=10/119)
+2026-05-04 18:01:00 - RSYNC: terraform-projects/terraform.tfstate
+         17,89K 100%   20,95kB/s    0:00:00 (xfr#61, to-chk=9/119)
+2026-05-04 18:01:00 - RSYNC: terraform-projects/terraform.tfstate.backup
+         17,89K 100%   20,95kB/s    0:00:00 (xfr#62, to-chk=8/119)
+2026-05-04 18:01:00 - RSYNC: terraform-projects/terraform.tfvars
+             70 100%    0,08kB/s    0:00:00 (xfr#63, to-chk=7/119)
+2026-05-04 18:01:00 - RSYNC: terraform-projects/variables.tf
+            161 100%    0,19kB/s    0:00:00 (xfr#64, to-chk=6/119)
+2026-05-04 18:01:00 - RSYNC: yandex-cloud/
+2026-05-04 18:01:00 - RSYNC: yandex-cloud/completion.bash.inc
+          9,01M 100%   10,13MB/s    0:00:00 (xfr#65, to-chk=5/119)
+2026-05-04 18:01:00 - RSYNC: yandex-cloud/completion.zsh.inc
+          9,01M 100%   10,05MB/s    0:00:00 (xfr#66, to-chk=4/119)
+2026-05-04 18:01:00 - RSYNC: yandex-cloud/path.bash.inc
+            116 100%    0,13kB/s    0:00:00 (xfr#67, to-chk=3/119)
+2026-05-04 18:01:00 - RSYNC: yandex-cloud/bin/
+2026-05-04 18:01:00 - RSYNC: yandex-cloud/bin/docker-credential-yc
+            289 100%    0,33kB/s    0:00:00 (xfr#68, to-chk=1/119)
+2026-05-04 18:01:00 - RSYNC: yandex-cloud/bin/yc
+        178,92M 100%   83,81MB/s    0:00:02 (xfr#69, to-chk=0/119)
+2026-05-04 18:01:00 - RSYNC: 
+2026-05-04 18:01:00 - RSYNC: sent 113,46M bytes  received 1,57K bytes  6,88M bytes/sec
+2026-05-04 18:01:00 - RSYNC: total size is 275,61M  speedup is 2,43
+2026-05-04 18:01:00 - SUCCESS: Remote backup completed successfully
+2026-05-04 18:01:00 - Remote backup process finished
